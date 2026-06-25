@@ -23,9 +23,9 @@ raffleButton.addEventListener("click", () => {
 
 	let winningVal = Math.floor(Math.random() * ticketBucket.length);
 
-	for (let i = 0; i < ticketBucket.length; i++) {
+	/*for (let i = 0; i < ticketBucket.length; i++) {
 		console.log(ticketBucket.at(i));
-	}
+	}*/
 
 	console.log(
 		"The Winner Is " +
@@ -35,12 +35,5 @@ raffleButton.addEventListener("click", () => {
 			")"
 	);
 
-	/*	let totalKids = nameInputs.length();
-
-	let winningVal = Math.floor(Math.random() * totalKids);
-
-	for (const e of nameInputs) {
-		if (currentIndex == winningVal) {
-		}
-	}*/
+	alert("The Winner Is " + ticketBucket.at(winningVal) + "!");
 });
